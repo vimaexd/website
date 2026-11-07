@@ -1,6 +1,18 @@
 {
     "projects": [
         {
+            "title": "Sable UI sounds",
+            "description": "notification and UI sounds composed for the Sable client for Matrix, licensed under CC BY-NC",
+            "image": "/assets/project_images/sablesounds.png",
+            "type": "Project",
+            "links": [
+                {
+                    "name": "Sable",
+                    "href": "https://sable.moe/"
+                }
+            ]
+        },
+        {
             "title": "wringler",
             "description": "stupid simple webring software in rust",
             "image": "/assets/project_images/wringler.png",
