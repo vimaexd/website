@@ -20,6 +20,7 @@ export default function LanyardBlock({ id }: { id: `${bigint}` }) {
         "911790844204437504", // cider
         "886578863147192350", // cider (as apple music)
         "1165957668758900787", // feishin
+        "773825528921849856"  // apple-music-discord-rpc
     ];
 
     const desktopMusicApp = lanyard.activities
