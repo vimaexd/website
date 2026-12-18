@@ -5,7 +5,7 @@
 @import '@catppuccin/tailwindcss/mocha.css';
 
 @theme inline {
-  --font-sans: InterDisplay;
+  --font-sans: 'Figtree', sans-serif;
   --font-mono: "monaspace", monospace;
 
   --shadow-mae: 0px 2px 32px 8px rgba(133, 72, 245, 0.1);

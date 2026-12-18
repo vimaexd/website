@@ -18,7 +18,8 @@ export const metadata: Metadata = {
 };
 
 const mainFont = Figtree({
-    subsets: ['latin']
+    subsets: ['latin'],
+    variable: "--font-sans",
 })
 
 const monaspace = localFont({
