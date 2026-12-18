@@ -2,7 +2,7 @@
     "projects": [
         {
             "title": "Sable UI sounds",
-            "description": "notification and UI sounds composed for the Sable client for Matrix, licensed under CC BY-NC",
+            "description": "notification and UI sounds composed for the Sable client for Matrix, licensed under CC BY",
             "image": "/assets/project_images/sablesounds.png",
             "type": "Project",
             "links": [
