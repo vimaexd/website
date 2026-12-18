@@ -1,6 +1,13 @@
 {
     "projects": [
         {
+            "title": "BEMANI icons",
+            "description": "SVG icons aggregated and/or created from scratch based off BEMANI games, created for arcade software",
+            "image": "/assets/project_images/bemani-icons.png",
+            "type": "Project",
+            "links": []
+        },
+        {
             "title": "Sable UI sounds",
             "description": "notification and UI sounds composed for the Sable client for Matrix, licensed under CC BY",
             "image": "/assets/project_images/sablesounds.png",
