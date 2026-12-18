@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import { Figtree, Tilt_Neon } from 'next/font/google';
 import LayoutWrappers from "./layoutWrappers";
 import { ComponentChildren } from "@mae/misc/types";
 
@@ -16,18 +17,9 @@ export const metadata: Metadata = {
     robots: "index, follow",
 };
 
-const interVariable = localFont({
-    src: [
-        {
-            path: "../assets/fonts/Inter/InterVariable.woff2",
-            style: "normal",
-        },
-        {
-            path: "../assets/fonts/Inter/InterVariable-Italic.woff2",
-            style: "italic",
-        },
-    ],
-});
+const mainFont = Figtree({
+    subsets: ['latin']
+})
 
 const monaspace = localFont({
     src: [
@@ -48,7 +40,7 @@ export default async function RootLayout({
         <html lang="en">
             <head></head>
             <body
-                className={`mocha ${interVariable.className} ${monaspace.variable} bg-ctp-crust text-gray-200`}
+                className={`mocha ${mainFont.className} ${monaspace.variable} bg-ctp-crust text-gray-200`}
             >
                 <LayoutWrappers>{children}</LayoutWrappers>
             </body>
