@@ -160,7 +160,7 @@ a:not(.a-unstyled) {
     }
 }
 
-/* scrolling song title, only runs when the text overflows its container */
+/* scrolling song title */
 .text-bounce {
     animation: text-bounce 4s ease-in-out infinite alternate;
     will-change: transform;
@@ -172,7 +172,6 @@ a:not(.a-unstyled) {
     }
 
     to {
-        /* distance is set inline via --scroll-distance, measured in JS */
         transform: translateX(var(--scroll-distance, 0px));
     }
 }
