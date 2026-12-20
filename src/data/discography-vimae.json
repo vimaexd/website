@@ -118,9 +118,35 @@
             "genre": "Speed House",
             "length": "4:17",
             "artists": ["vimae"]
+        },
+        {
+            "id": "furniture",
+            "name": "Furniture (feat. Kasane Teto)",
+            "genre": "Pop",
+            "length": "3:03",
+            "artists": ["vimae"]
         }
     ],
     "releases": [
+        {
+            "slug": "furniture",
+            "title": "Furniture",
+            "type": "Single",
+            "year": 2026,
+            "release_date": "20/12/2026",
+            "tracks": [
+                "track:furniture"
+            ],
+            "links": {
+                "bandcamp": "https://vimae.bandcamp.com/album/furniture",
+                "applemusic": "https://music.apple.com/gb/album/furniture/6849694306",
+                "spotify": "https://open.spotify.com/track/6oVjITEAw0fD1MYotsrQur",
+                "soundcloud": "https://soundcloud.com/vimae/furniture",
+                "youtube": "https://www.youtube.com/watch?v=khesVWYCLG8"
+            },
+            "artist_comment": "",
+            "album_art": "/assets/music/covers/furniture.jpg"
+        },
         {
             "slug": "finditviolet",
             "title": "find it (violet's mix)",
